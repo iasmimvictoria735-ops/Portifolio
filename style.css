@@ -1,0 +1,175 @@
+/* --- Configuração Global e Fontes --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+:root {
+    --bg-dark: #0d0a12;           /* Preto profundo */
+    --bg-light-dark: #1a1323;     /* Roxo bem escuro para seções */
+    --text-primary: #e0dff6;      /* Branco suave */
+    --text-secondary: #b9a9e0;    /* Roxo acinzentado para detalhes */
+    --accent-color: #7b5fc0;      /* Roxo médio elegante */
+    --accent-glow: rgba(123, 95, 192, 0.25); /* Glow discreto */
+}
+
+/* --- Reset / Geral --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: var(--bg-dark);
+    color: var(--text-primary);
+    line-height: 1.6;
+}
+
+h1,h2,h3,h4,h5,h6 {
+    font-weight: 600;
+}
+
+/* --- Navbar --- */
+.navbar-glass {
+    background: rgba(20, 15, 40, 0.7);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid var(--accent-glow);
+}
+
+.nav-link {
+    transition: color 0.2s ease;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* --- Hero Section --- */
+.hero-section {
+    min-height: 100vh;
+    background: linear-gradient(rgba(13,10,18,0.85), rgba(13,10,18,0.95)),
+                url('https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1350&q=80');
+    background-size: cover;
+    background-position: center;
+}
+
+.foto-perfil {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid var(--accent-color);
+    box-shadow: 0 0 10px var(--accent-glow);
+}
+
+/* --- Typewriter --- */
+.typewriter-text {
+    color: var(--accent-color);
+    font-weight: 600;
+    border-right: 2px solid var(--accent-color);
+    animation: blinkCursor 0.7s infinite;
+}
+
+@keyframes blinkCursor {
+    from { border-right-color: var(--accent-color); }
+    to { border-right-color: transparent; }
+}
+
+/* --- Seções --- */
+.section-darker {
+    background-color: var(--bg-light-dark);
+}
+
+section {
+    padding: 6rem 0;
+}
+
+/* --- Cards de Projetos --- */
+.project-card {
+    background: rgba(58, 41, 85, 0.6); /* Roxo escuro elegante */
+    backdrop-filter: blur(6px);
+    border: 1px solid var(--accent-glow);
+    border-radius: 18px;
+    padding: 2rem;
+    height: 420px; /* Mais compridos */
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px var(--accent-glow);
+}
+
+.project-card .card-title {
+    color: #fff;
+}
+
+/* --- Tags de Projetos --- */
+.card-tags span {
+    margin-right: 0.5rem;
+    margin-top: 0.5rem;
+}
+
+/* --- Tags de Habilidade --- */
+#skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.skill-tag {
+    background-color: #3f2e60; /* Roxo escuro */
+    border: 1px solid var(--accent-glow);
+    color: var(--text-primary);
+    padding: 0.6rem 1.2rem;
+    border-radius: 25px;
+    font-weight: 500;
+    transition: 0.2s;
+}
+
+.skill-tag:hover {
+    background-color: var(--accent-color);
+    color: #fff;
+    transform: scale(1.05);
+}
+
+/* --- Botões --- */
+.btn-outline-light, .btn-outline-primary {
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    transition: 0.2s;
+}
+
+.btn-outline-light:hover, .btn-outline-primary:hover {
+    background-color: var(--accent-color);
+    color: #fff;
+}
+
+/* --- Rodapé --- */
+footer {
+    background-color: var(--bg-dark);
+    border-top: 1px solid var(--accent-glow);
+    color: var(--text-secondary);
+}
+
+.btn-social {
+    font-size: 2rem;
+    color: var(--text-secondary);
+    transition: 0.2s;
+}
+
+.btn-social:hover {
+    color: var(--accent-color);
+}
+
+/* --- Fade-in --- */
+.fade-in-section {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+.fade-in-section.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
